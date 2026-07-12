@@ -35,6 +35,11 @@ public class StudentController {
         return  "Student Record Are Delect";
     }
 
+    @GetMapping("/demoAPI")
+    public String demoAPI(){
+        return "API test SuccessFully";
+    }
+
     @PutMapping("/{id}")
     public  Student  UpdateRecord(@PathVariable Long id,@RequestBody Student s1){
         Student exits=studentrepo.findById(id).orElse(null);
